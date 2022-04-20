@@ -7,67 +7,26 @@
     * [Projects](#projects)
 - [Contributing](#contributing)
 
-## Presentation
+# Presentation
 
 The `saagieapi` python package implements python API wrappers to easily interact with the Saagie platform in python.
 
-## Installing
+# Installing
 
 ```bash
 pip install saagieapi==<version>
 ```
 
-### Compatibility with your Saagie platform
+## Compatibility with your Saagie platform
 
 | **Saagie platform version** | **saagie-api release** |
 |-----------------------------|------------------------|
 | < 2.2.0                     | < 0.6.0                |
 | >= 2.2.0                    | >= 0.6.0               |
 
-## Usage
+# Usage
 
-
-```python
-from saagieapi import SaagieApi
-
-saagie = SaagieApi(url_saagie="<url>",
-                   id_platform="1",
-                   user="<saagie-user-name>",
-                   password="<saagie-user-password>",
-                   realm="saagie")
-
-# Create a project named 'Project_test' on the saagie platform
-project_dict = saagie.projects.create(name="Project_test",
-                                     group="<saagie-group-with-proper-permissions>",
-                                     role='Manager',
-                                     description='A test project')
-
-# Save the project id
-project_id = project_dict['createProject']['id']
-
-# Create a python job named 'Python test job' inside this project
-job_dict = saagie.jobs.create(job_name="Python test job",
-                             project_id=project_id,
-                             file='<path-to-local-file>',
-                             description='Amazing python job',
-                             category='Processing',
-                             technology_catalog='Saagie',
-                             technology='python',
-                             runtime_version='3.6',
-                             command_line='python {file} arg1 arg2',
-                             release_note='',
-                             extra_technology=''
-                             )
-
-# Save the job id
-job_id = job_dict['data']['createJob']['id']
-
-# Run the python job and wait for its completion
-saagie.jobs.run_with_callback(job_id=job_id, freq=10, timeout=-1)
-
-```
-
-### Connecting to your platform
+## Connecting to your platform
 
 There are 2 options to connect to your platform :  
 
@@ -91,7 +50,17 @@ saagie = SaagieApi.easy_connect(url_saagie_platform="<url>",
                    password="<saagie-user-password>")
 ```
 
-#### Finding your platform, project, job and instances ids
+# Using the different endpoints
+
+Once connected with one of the 2 methods explained above, you can now use the different endpoints to interact with :
+- projects : `saagie.projects.xxx`, see the list of methods available [here](wiki/Projects)
+- jobs : `saagie.jobs.xxx`, see the list of methods available [here](wiki/Jobs)
+- apps : `saagie.apps.xxx`, see the list of methods available [here](wiki/Apps)
+- pipelines : `saagie.pipelines.xxx`, see the list of methods available [here](wiki/Pipelines)
+- environment variables : `saagie.env_vars.xxx`, see the list of methods available [here](wiki/Environment-variables)
+- docker credentials : `saagie.docker_credentials.xxx`, see the list of methods available [here](wiki/Docker-credentials)
+
+## Finding your platform, project, job and instances ids
 
 Your Saagie projects homepage has the following structure `https://<REALM>-workspace.me.saagie.com/projects/platform/<PLATFORM_ID>/`
 
