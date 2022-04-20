@@ -163,5 +163,8 @@ saagieapi.projects.delete("8321e13c-892a-4481-8552-5be4d6cc5df4")
 ```
 
 Response payload example : 
-{'archiveProject': True}
+```json
+{
+   "archiveProject":true
+}
 ```
