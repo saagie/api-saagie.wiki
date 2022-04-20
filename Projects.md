@@ -45,18 +45,119 @@ Response payload example :
 
 **saagieapi.projects.get_id**
 
+Example : 
+
+```python
+saagieapi.projects.get_id("Project A")
+
+```
+Response payload example : 
+```
+8321e13c-892a-4481-8552-5be4d6cc5df4
+```
+
 ## Getting project information
 
 **saagieapi.projects.get_info**
+
+Example : 
+
+```python
+saagieapi.projects.get_info("8321e13c-892a-4481-8552-5be4d6cc5df4")
+
+```
+Response payload example : 
+```json
+{
+   "project":{
+      "name":"Project A",
+      "creator":"john.doe",
+      "description":"My project A",
+      "jobsCount":49,
+      "status":"READY"
+   }
+}
+```
 
 ## Getting project available technologies
 
 **saagieapi.projects.get_technologies**
 
+Example : 
+
+```python
+saagieapi.projects.get_technologies("8321e13c-892a-4481-8552-5be4d6cc5df4")
+
+```
+Response payload example : 
+```json
+{
+   "technologiesByCategory":[
+      {
+         "jobCategory":"Extraction",
+         "technologies":[
+            {
+               "id":"0db6d0a7-ad4b-45cd-8082-913a192daa25"
+            },
+            {
+               "id":"2efec57d-b03c-4b37-9e36-c2588585501f"
+            }
+         ]
+      },
+      {
+         "jobCategory":"Processing",
+         "technologies":[
+            {
+               "id":"23a2c94c-f785-4d5e-99ed-b9d49489b766"
+            }
+         ]
+      },
+      {
+         "jobCategory":"Smart App",
+         "technologies":[
+            {
+               "id":"528bfa9c-6a26-434a-a7bb-0cd0222ba469"
+            },
+            {
+               "id":"14ab12ec-2001-4bd6-86e6-33717d9c6cfb"
+            }
+         ]
+      }
+   ]
+}
+```
+
 ## Creating a project
 
 **saagieapi.projects.create**
 
+Example : 
+
+```python
+saagieapi.projects.create(name="Project A",
+                          group="my-group",
+                          role="Manager",
+                          description="Project A")
+
+```
+Response payload example : 
+```json
+{
+   "createProject":{
+      "id":"8321e13c-892a-4481-8552-5be4d6cc5df4",
+      "name":"Project A",
+      "creator":"john.doe"
+   }
+}
+```
+
 ## Deleting a project
 
 **saagieapi.projects.delete**
+
+Example : 
+
+```python
+saagieapi.projects.delete("8321e13c-892a-4481-8552-5be4d6cc5df4")
+
+```
