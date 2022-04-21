@@ -50,7 +50,7 @@ saagie = SaagieApi.easy_connect(url_saagie_platform="<url>",
                    password="<saagie-user-password>")
 ```
 
-# Using the different endpoints
+## Using the different endpoints
 
 Once connected with one of the 2 methods explained above, you can now use the different endpoints to interact with :
 - projects : `saagie.projects.xxx`, see the list of methods available [here](wiki/Projects)
