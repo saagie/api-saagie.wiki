@@ -2,10 +2,8 @@
 
 
 - [Presentation](#presentation)
-- [Installation](#installation)
+- [Installation](#installing)
 - [Usage](#usage)
-    * [Projects](#projects)
-- [Contributing](#contributing)
 
 # Presentation
 
