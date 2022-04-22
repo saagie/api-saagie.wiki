@@ -2,9 +2,10 @@
 1. [Listing projects](#Listing-projects)
 2. [Getting project id from name](#Getting-project-id-from-name)
 3. [Getting project information](#Getting-project-information)
-4. [Getting project available technologies](#Getting-project-available-technologies)
-5. [Creating a project](#Creating-a-project)
-6. [Deleting a project](#Deleting-a-project)
+4. [Getting project available jobs technologies](#Getting-project-available-jobs-technologies)
+5. [Getting project available apps technologies](#Getting-project-available-apps-technologies)
+6. [Creating a project](#Creating-a-project)
+7. [Deleting a project](#Deleting-a-project)
 
 ## Listing projects
 
@@ -79,14 +80,14 @@ Response payload example :
 }
 ```
 
-## Getting project available technologies
+## Getting project available jobs technologies
 
-**saagieapi.projects.get_technologies**
+**saagieapi.projects.get_jobs_technologies**
 
 Example : 
 
 ```python
-saagieapi.projects.get_technologies("8321e13c-892a-4481-8552-5be4d6cc5df4")
+saagieapi.projects.get_jobs_technologies("8321e13c-892a-4481-8552-5be4d6cc5df4")
 
 ```
 Response payload example : 
@@ -122,6 +123,30 @@ Response payload example :
                "id":"14ab12ec-2001-4bd6-86e6-33717d9c6cfb"
             }
          ]
+      }
+   ]
+}
+```
+
+## Getting project available apps technologies
+
+**saagieapi.projects.get_apps_technologies**
+
+Example : 
+
+```python
+saagieapi.projects.get_apps_technologies("8321e13c-892a-4481-8552-5be4d6cc5df4")
+
+```
+Response payload example : 
+```json
+{
+   "appTechnologies":[
+      {
+         "id":"7d3f247c-b5a9-4a34-a0a2-f6b209bc2b63"
+      },
+      {
+         "id":"5dbc03b5-c947-4c8e-874a-1c580687a9a8"
       }
    ]
 }
