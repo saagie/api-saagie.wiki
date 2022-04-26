@@ -148,4 +148,31 @@ Response payload example :
 ```
 
 ## Deleting docker credentials
+
+**saagieapi.docker_credentials.delete**
+
+Example : 
+
+```python
+saagieapi.docker_credentials.delete(project_id="860b8dc8-e734-4c98-b2e7-f9ec32ab4771", credential_id="0cb2662f-84eb-4a7d-93cb-2340f7773bce")
+
+```
+Response payload example : 
+```
+{'deleteDockerCredentials': True}
+```
+
 ## Deleting docker credentials for username
+
+**saagieapi.docker_credentials.delete_for_username**
+
+Example : 
+
+```python
+saagieapi.docker_credentials.delete_for_username(project_id="860b8dc8-e734-4c98-b2e7-f9ec32ab4771", username="myuser")
+
+```
+Response payload example : 
+```
+{'deleteDockerCredentials': True}
+```
