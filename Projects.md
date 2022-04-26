@@ -162,11 +162,14 @@ Example :
 
 ```python
 saagieapi.projects.create(name="Project A",
-                          group="my-group",#name of the group to add the given role to
-                          role="Manager",#role to give to the given group on the project(Manager, Editor, Viewer)
-                          description="Project A"
-jobs_technologies_allowed={"saagie":["python","java"],"saagie community":["spark for aws"]}
-apps_technologies_allowed={"saagie":["grafana"],"saagie community":["superset"]}
+                          group="my-group",  # name of the group to add the given role to
+                          role="Manager",  # role to give to the given group on the project(Manager, Editor, Viewer)
+                          description="Project A",
+                          jobs_technologies_allowed={"saagie": ["python", "java"],
+                                                     "saagie community": ["spark for aws"]},
+                          apps_technologies_allowed={"saagie": ["grafana"],
+                                                     "saagie community": ["superset"]}
+                          )
 )
 
 ```
