@@ -1,19 +1,88 @@
 # Features implemented
-1. [Feature A](#Feature-A)
+1. [Listing credentials](#Listing-credentials)
+2. [Getting credentials information](#Getting-credentials-information)
+3. [Getting credentials information for username](#Getting-credentials-information-for-username)
+4. [Upgrading credentials](#Upgrading credentials)
+5. [Upgrading credentials for username](#Upgrading-credentials-for-username)
+6. [Creating docker credentials](#Creating-docker-credentials)
+7. [Deleting docker credentials](#Deleting-docker-credentials)
+8. [Deleting docker credentials for username](#Deleting-docker-credentials-for-username)
 
+## Listing credentials
 
-## Feature A
-
-**saagieapi.docker_credentials.xxx**
+**saagieapi.docker_credentials.list_for_project**
 
 Example : 
 
 ```python
-saagieapi.docker_credentials.xxx()
+saagieapi.docker_credentials.list_for_project(project_id="860b8dc8-e734-4c98-b2e7-f9ec32ab4771")
 
 ```
 Response payload example : 
 ```json
+{
+   "allDockerCredentials":[
+      {
+         "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
+         "registry":"None",
+         "username":"myuser",
+         "lastUpdate":"2022-04-26T14:20:17.118Z",
+         "jobs":[
+            
+         ]
+      }
+   ]
+}
+```
 
+## Getting credentials information
+
+**saagieapi.docker_credentials.get_info**
+
+Example : 
+
+```python
+saagieapi.docker_credentials.get_info(project_id="860b8dc8-e734-4c98-b2e7-f9ec32ab4771", credential_id="0cb2662f-84eb-4a7d-93cb-2340f7773bce")
 
 ```
+Response payload example : 
+```
+{
+         "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
+         "registry":"None",
+         "username":"myuser",
+         "lastUpdate":"2022-04-26T14:20:17.118Z",
+         "jobs":[
+            
+         ]
+      }
+```
+
+## Getting credentials information for username
+
+**saagieapi.docker_credentials.get_info_for_username**
+
+Example : 
+
+```python
+saagieapi.docker_credentials.get_info_for_username(project_id="860b8dc8-e734-4c98-b2e7-f9ec32ab4771", username="myuser")
+
+```
+Response payload example : 
+```
+{
+         "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
+         "registry":"None",
+         "username":"myuser",
+         "lastUpdate":"2022-04-26T14:20:17.118Z",
+         "jobs":[
+            
+         ]
+      }
+```
+
+## Upgrading credentials
+## Upgrading credentials for username
+## Creating docker credentials
+## Deleting docker credentials
+## Deleting docker credentials for username
