@@ -1,4 +1,4 @@
-# Features implemented
+
 1. [Getting cluster capacity](#Getting-cluster-capacity)
 2. [Getting repositories info](#Getting-repositories-info)
 
