@@ -51,12 +51,12 @@ saagie = SaagieApi.easy_connect(url_saagie_platform="<url>",
 ## Using the different endpoints
 
 Once connected with one of the 2 methods explained above, you can now use the different endpoints to interact with :
-- projects : `saagie.projects.xxx`, see the list of methods available [here](wiki/Projects)
-- jobs : `saagie.jobs.xxx`, see the list of methods available [here](wiki/Jobs)
-- apps : `saagie.apps.xxx`, see the list of methods available [here](wiki/Apps)
-- pipelines : `saagie.pipelines.xxx`, see the list of methods available [here](wiki/Pipelines)
-- environment variables : `saagie.env_vars.xxx`, see the list of methods available [here](wiki/Environment-variables)
-- docker credentials : `saagie.docker_credentials.xxx`, see the list of methods available [here](wiki/Docker-credentials)
+- projects : `saagie.projects.xxx`, see the list of methods available [here](wiki/2---Projects)
+- jobs : `saagie.jobs.xxx`, see the list of methods available [here](wiki/3---Jobs)
+- apps : `saagie.apps.xxx`, see the list of methods available [here](wiki/4---Apps)
+- pipelines : `saagie.pipelines.xxx`, see the list of methods available [here](wiki/5---Pipelines)
+- environment variables : `saagie.env_vars.xxx`, see the list of methods available [here](wiki/6---Environment-variables)
+- docker credentials : `saagie.docker_credentials.xxx`, see the list of methods available [here](wiki/7---Docker-credentials)
 
 ## Finding your platform, project, job and instances ids
 
