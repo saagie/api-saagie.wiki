@@ -212,13 +212,41 @@ Response payload example :
 Example :
 
 ```python
-saagieapi.jobs.create()
-TODO
-
+saagie.jobs.create(job_name="my job",
+                   project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771",
+                   file="/tmp/test.py",
+                   description='My description',
+                   category='Extraction',
+                   technology='python',
+                   technology_catalog='Saagie',
+                   runtime_version='3.9',
+                   command_line='python {file}',
+                   release_note='First release',
+                   extra_technology='',
+                   extra_technology_version='',
+                   cron_scheduling='0 0 * * *',
+                   schedule_timezone='Europe/Paris',
+                   resources={"cpu": {"request": 0.5, "limit": 2.6}, "memory": {"request": 1.0}},
+                   emails=['email1@saagie.io', 'email2@saagie.io'],
+                   status_list=["FAILED", "KILLED"]
+                   )
 ```
 Response payload example :
 ```json
-
+{
+   "data":{
+      "createJob":{
+         "id":"60f46dce-c869-40c3-a2e5-1d7765a806db",
+         "versions":[
+            {
+               "number":1,
+               "__typename":"JobVersion"
+            }
+         ],
+         "__typename":"Job"
+      }
+   }
+}
 ```
 ## Editing a job
 
@@ -227,13 +255,49 @@ Response payload example :
 Example :
 
 ```python
-saagieapi.jobs.edit()
-TODO
+saagieapi.jobs.edit(job_id="60f46dce-c869-40c3-a2e5-1d7765a806db",
+                 job_name="newname",
+                 description="new desc",
+                 is_scheduled=True,
+                 cron_scheduling='0 * * * *',
+                 schedule_timezone='Europe/Paris',
+                 resources={"cpu": {"request": 1.5, "limit": 2.2}, "memory": {"request": 2.0}},
+                 emails=['email1@saagie.io'],
+                 status_list=["FAILED", "QUEUED"]
+                 )
 
 ```
 Response payload example :
 ```json
-
+{
+   "editJob":{
+      "id":"60f46dce-c869-40c3-a2e5-1d7765a806db",
+      "name":"newname",
+      "description":"new desc",
+      "isScheduled":true,
+      "cronScheduling":"0 * * * *",
+      "scheduleTimezone":"Europe/Paris",
+      "resources":{
+         "cpu":{
+            "request":1.5,
+            "limit":2.2
+         },
+         "memory":{
+            "request":2.0,
+            "limit":"None"
+         }
+      },
+      "alerting":{
+         "emails":[
+            "email1@saagie.io"
+         ],
+         "statusList":[
+            "FAILED",
+            "QUEUED"
+         ]
+      }
+   }
+}
 ```
 ## Upgrading a job
 
@@ -242,13 +306,24 @@ Response payload example :
 Example :
 
 ```python
-saagieapi.jobs.upgrade()
-TODO
+saagieapi.jobs.upgrade(job_id="60f46dce-c869-40c3-a2e5-1d7765a806db",
+                    use_previous_artifact=True,
+                    runtime_version='3.8',
+                    command_line='python {file} new_arg',
+                    release_note="Second version"
+                    )
 
 ```
 Response payload example :
 ```json
-
+{
+   "data":{
+      "addJobVersion":{
+         "number":2,
+         "__typename":"JobVersion"
+      }
+   }
+}
 ```
 ## Upgrading a job by its name
 
@@ -257,13 +332,24 @@ Response payload example :
 Example :
 
 ```python
-saagieapi.jobs.upgrade_by_name()
-TODO
-
+saagie.jobs.upgrade_by_name(job_name="my job",
+                   project_name="My project",
+                    use_previous_artifact=True,
+                    runtime_version='3.8',
+                    command_line='python {file} new_arg',
+                    release_note="Second version"
+                    )
 ```
 Response payload example :
 ```json
-
+{
+   "data":{
+      "addJobVersion":{
+         "number":3,
+         "__typename":"JobVersion"
+      }
+   }
+}
 ```
 ## Deleting a job
 
