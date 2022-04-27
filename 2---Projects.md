@@ -1,4 +1,4 @@
-# Features implemented
+
 1. [Listing projects](#Listing-projects)
 2. [Getting project id from name](#Getting-project-id-from-name)
 3. [Getting project information](#Getting-project-information)
