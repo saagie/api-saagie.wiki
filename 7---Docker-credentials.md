@@ -1,4 +1,4 @@
-# Features implemented
+
 1. [Listing credentials](#Listing-credentials)
 2. [Getting credentials information](#Getting-credentials-information)
 3. [Getting credentials information for username](#Getting-credentials-information-for-username)
