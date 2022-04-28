@@ -1,0 +1,258 @@
+1. [Listing apps in project](#Listing-apps_in_project)
+2. [Getting apps information](#Getting-apps-information)
+3. [Creating app from Docker image](#Creating_app_from_Docker_image)
+4. [Creating app from catalog](#Creating_app_from_catalog)
+5. [Editing an app](#Edit_an_app)
+6. [Deleting an app](#Deleting-an-app)
+7. [Running an app](#Run-an-app)
+7. [Stopping an app](#Stop-an-app)
+
+## Listing apps in project
+
+**saagieapi.apps.list_for_project**
+
+Example : 
+
+```python
+saagieapi.apps.list_for_project(project_id = your_project_id)
+
+```
+Response payload example : 
+```json
+{
+   "labWebApps":[
+      {
+        "id": "7bf350fc-xxxx-xxxx-xxxx-3bf9298b27fa",
+   	"name": "test apps",
+   	"description": "",
+   	"countJobInstance": 0,
+   	"versions": [{"number": 1,
+     	"creationDate": "2022-04-27T09:48:46.867Z",
+     	"releaseNote": "",
+     	"runtimeVersion": <> (None),
+     	"commandLine": None,
+     	"isMajor": False,
+     	"isCurrent": True,
+     	"dockerInfo": {"image": "saagie/",
+      	"dockerCredentialsId": None},
+     	"exposedPorts": [],
+     	"storagePaths": []}],
+   	"category": "",
+   	"technology": {"id": "36912c68-xxxx-xxxx-xxxx-b5ded8eb7b13"},
+   	"alerting": None,
+   	"creationDate": "2022-04-27T09:48:46.867Z",
+   	"isDeletable": True,
+   	"graphPipelines": [],
+   	"storageSizeInMB": 128,
+   	"doesUseGPU": False,
+   	"resources": None
+      },
+      {
+        "id": "7bf350fc-xxxx-xxxx-xxxx-3bf9298b27fa",
+   	"name": "test apps",
+   	"description": "",
+   	"countJobInstance": 0,
+   	  ..........
+   	  ..........
+      }
+   ]
+}
+
+```
+
+
+
+## Get apps information
+
+**saagieapi.apps.get_info**
+
+Example : 
+
+```python
+saagieapi.apps.get_info(your_app_id)
+
+```
+
+Response payload example : 
+```json
+
+{
+   "labWebApp":
+        {
+	"id": your_app_id,
+  	"name": "test apps",
+  	"description": "",
+  	"countJobInstance": 0,
+  	"versions": [{"number": 1,
+    	"creationDate": "2022-04-27T09:48:46.867Z",
+    	"releaseNote": "",
+    	"runtimeVersion": None,
+    	"commandLine": None,
+    	"isMajor": False,
+    	"isCurrent": True,
+    	"dockerInfo": {"image": "saagie/xxxx",
+     	"dockerCredentialsId": None},
+    	"exposedPorts": [],
+    	"storagePaths": []}],
+  	"category": "",
+  	"technology": {"id": "36912c68-xxxx-xxxx-xxxx-b5ded8eb7b13"},
+  	"alerting": None,
+  	"creationDate": "2022-04-27T09:48:46.867Z",
+  	"isDeletable": True,
+  	"graphPipelines": [],
+  	"storageSizeInMB": 128,
+  	"doesUseGPU": False,
+        "resources": None
+  	}
+ }
+
+
+```
+
+
+## Creating app from Docker image
+
+**saagieapi.apps.create_from_scratch**
+
+Example : 
+
+```python
+saagieapi.apps.create_from_scratch(project_id=your_project_id, app_name="App Example Scratch", image="xxxx/xxxx")
+
+```
+
+Response payload example : 
+```json
+
+{
+     "createJob": 
+     {
+	"id": "befeacff-8b3b-4269-bf6d-73b5f369313a",
+  	"versions": [{"number": 1, "__typename": "JobVersion"}],
+  	"__typename": "Job"
+     }
+ }
+
+
+```
+
+
+## Creating app from catalog
+
+**saagieapi.apps.create_from_catalog**
+
+Example : 
+
+```python
+saagieapi.apps.create_from_catalog(project_id=your_project_id, app_name="App_Example_Scratch",
+				   technology="Kibana", technology_catalog="Saagie",
+				   context="7.6.2" )
+
+```
+
+Response payload example : 
+```json
+{
+   "createJob": 
+     {
+	"id": "2606b940-3537-40ac-8f3c-9f3f383b6bfe",
+  	"versions": [{"number": 1, "__typename": "JobVersion"}],
+  	"__typename": "Job"
+     }
+ }
+```
+
+
+## Editing an app
+
+**saagieapi.apps.edit**
+
+Example : 
+
+```python
+saagieapi.apps.edit(app_id="befeacff-8b3b-4269-bf6d-73b5f369313a",app_name= "App_Example_Scratch_modify")
+```
+
+Response payload example : 
+```json
+{
+   "editJob": 
+   {
+	"id": "befeacff-8b3b-4269-bf6d-73b5f369313a",
+  	"name": "App_Example_Scratch_modify",
+  	"description": "",
+  	"creationDate": "2022-04-28T10:33:22.329Z",
+  	"technology": {"id": "36912c68-d084-43b9-9fda-b5ded8eb7b13"},
+  	"alerting": None
+  	}
+ }
+
+
+```
+
+
+## Deleting an app
+
+**saagieapi.apps.delete**
+
+Example : 
+
+```python
+saagieapi.apps.delete(app_id=your_app_id)
+```
+
+Response payload example : 
+```json
+
+
+```
+
+
+
+## Running an app
+
+**saagieapi.apps.run**
+
+Example : 
+
+```python
+saagie.apps.run("befeacff-8b3b-4269-bf6d-73b5f369313a")
+```
+
+Response payload example : 
+```json
+{
+    "runJob":
+    {
+        "id": "6bd314a7-f929-4e55-ab1e-0ade7d91a607",
+        "status": "REQUESTED"
+    }
+}
+```
+
+
+## Stopping an app
+
+**saagieapi.apps.stop**
+
+Example : 
+
+```python
+saagieapi.apps.stop(app_id=your_app_id)
+```
+
+Response payload example : 
+```json
+{
+    "stopJobInstance": 
+       {
+	"id": "9a9b5ff1-b97d-4a81-adc2-a3e392647a8f",
+  	"number": 1,
+  	"status": "KILLING",
+  	"startTime": "2022-04-28T10:48:35.331Z",
+  	"endTime": None,
+  	"jobId": "2606b940-3537-40ac-8f3c-9f3f383b6bfe"
+  	}
+}
+
+```
