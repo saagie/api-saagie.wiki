@@ -170,5 +170,9 @@ saagie.pipelines.create_graph(project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771",
 ```
 Response payload example : 
 ```json
-{'createGraphPipeline': {'id': 'ca79c5c8-2e57-4a35-bcfc-5065f0ee901c'}}
+{
+  "createGraphPipeline": {
+    "id": "ca79c5c8-2e57-4a35-bcfc-5065f0ee901c"
+  }
+}
 ```
