@@ -1,5 +1,7 @@
 
 1. [Listing pipelines for a project](#Listing-pipelines-project)
+2. [Getting pipeline id from project name and pipeline name](#Getting-pipeline-id-from-name)
+
 
 ## Listing pipelines for a project
 
@@ -63,5 +65,20 @@ Response payload example :
   }
 }
 
+```
 
+
+## Getting pipeline id from project name and pipeline name
+
+**saagieapi.pipelines.get_id**
+
+Example : 
+
+```python
+saagieapi.pipelines.get_id(project_name="Project A", pipeline_name="Pipeline A")
+
+```
+Response payload example : 
+```
+5d1999f5-fa70-47d9-9f41-55ad48333629
 ```
