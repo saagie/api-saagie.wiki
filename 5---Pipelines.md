@@ -1,19 +1,68 @@
 
-1. [Feature A](#Feature-A)
+1. [Listing pipelines for a project](#Listing pipelines for a project)
 
 
-## Feature A
+## Listing pipelines for a project
 
-**saagieapi.pipelines.xxx**
+**saagieapi.pipelines.list_for_project**
 
 Example : 
 
 ```python
-saagieapi.pipelines.xxx()
+saagieapi.pipelines.list_for_project(project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771")
 
 ```
 Response payload example : 
-```json
+```
+{
+  "project": {
+    "pipelines": [
+      {
+        "id": "5d1999f5-fa70-47d9-9f41-55ad48333629",
+        "name": "Pipeline A",
+        "description": "My Pipeline A",
+        "alerting": null,
+        "pipelineInstanceCount": 0,
+        "instances": [],
+        "creationDate": "2022-01-31T10:36:42.327Z",
+        "creator": "john.doe",
+        "isScheduled": false,
+        "cronScheduling": null,
+        "scheduleStatus": null,
+        "scheduleTimezone": "UTC",
+        "isLegacyPipeline": false
+      },
+      {
+        "id": "9a2642df-550c-4c69-814f-1008f177b0e1",
+        "name": "Pipeline B",
+        "description": null,
+        "alerting": null,
+        "pipelineInstanceCount": 2,
+        "instances": [
+          {
+            "id": "cc22c32a-66c5-43ad-b176-444cee7079ff",
+            "status": "SUCCEEDED",
+            "startTime": "2022-03-15T11:42:07.559Z",
+            "endTime": "2022-03-15T11:43:17.716Z"
+          },
+          {
+            "id": "d7aba483-3bd9-4505-b70c-84c4d212345",
+            "status": "SUCCEEDED",
+            "startTime": "2022-02-04T00:00:00.062Z",
+            "endTime": "2022-02-04T00:00:27.249Z"
+          }
+        ],
+        "creationDate": "2022-02-03T14:41:39.422Z",
+        "creator": "john.doe",
+        "isScheduled": false,
+        "cronScheduling": null,
+        "scheduleStatus": null,
+        "scheduleTimezone": "UTC",
+        "isLegacyPipeline": false
+      }
+    ]
+  }
+}
 
 
 ```
