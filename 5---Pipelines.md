@@ -1,6 +1,5 @@
 
-1. [Listing pipelines for a project](#Listing pipelines for a project)
-
+1. [Listing pipelines for a project](#Listing-pipelines-project)
 
 ## Listing pipelines for a project
 
