@@ -29,7 +29,7 @@ Response payload example :
    	"versions": [{"number": 1,
      	"creationDate": "2022-04-27T09:48:46.867Z",
      	"releaseNote": "",
-     	"runtimeVersion": <> (None),
+     	"runtimeVersion": None,
      	"commandLine": None,
      	"isMajor": False,
      	"isCurrent": True,
