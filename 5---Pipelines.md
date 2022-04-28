@@ -1,6 +1,8 @@
 
 1. [Listing pipelines for a project](#Listing-pipelines-project)
 2. [Getting pipeline id from project name and pipeline name](#Getting-pipeline-id-from-name)
+3. [Getting pipeline information](#Getting-pipeline-info)
+4. [Getting pipeline instance information](#Getting-pipeline-instance-info)
 
 
 ## Listing pipelines for a project
@@ -41,13 +43,13 @@ Response payload example :
         "pipelineInstanceCount": 2,
         "instances": [
           {
-            "id": "cc22c32a-66c5-43ad-b176-444cee7079ff",
+            "id": "cc11c32a-66c5-43ad-b176-444cee7079ff",
             "status": "SUCCEEDED",
             "startTime": "2022-03-15T11:42:07.559Z",
             "endTime": "2022-03-15T11:43:17.716Z"
           },
           {
-            "id": "d7aba483-3bd9-4505-b70c-84c4d212345",
+            "id": "d7aba110-3bd9-4505-b70c-84c4d212345",
             "status": "SUCCEEDED",
             "startTime": "2022-02-04T00:00:00.062Z",
             "endTime": "2022-02-04T00:00:27.249Z"
@@ -81,4 +83,57 @@ saagieapi.pipelines.get_id(project_name="Project A", pipeline_name="Pipeline A")
 Response payload example : 
 ```
 5d1999f5-fa70-47d9-9f41-55ad48333629
+```
+
+## Getting pipeline information
+
+**saagieapi.pipelines.get_info**
+
+Example : 
+
+```python
+saagieapi.pipelines.get_info(pipeline_id="5d1999f5-fa70-47d9-9f41-55ad48333629")
+
+```
+Response payload example : 
+```
+{
+  "graphPipeline": {
+    "id": "5d1999f5-fa70-47d9-9f41-55ad48333629",
+    "name": "Pipeline A",
+    "description": "My Pipeline A",
+    "alerting": null,
+    "pipelineInstanceCount": 0,
+    "instances": [],
+    "creationDate": "2022-01-31T10:36:42.327Z",
+    "creator": "john.doe",
+    "isScheduled": false,
+    "cronScheduling": null,
+    "scheduleStatus": null,
+    "scheduleTimezone": "UTC",
+    "isLegacyPipeline": false
+  }
+}
+```
+
+## Getting pipeline instance information
+
+**saagieapi.pipelines.get_instance**
+
+Example : 
+
+```python
+saagieapi.pipelines.get_instance(pipeline_instance_id="cc11c32a-66c5-43ad-b176-444cee7079ff")
+
+```
+Response payload example : 
+```
+{
+  "pipelineInstance": {
+    "id": "cc11c32a-66c5-43ad-b176-444cee7079ff",
+    "status": "SUCCEEDED",
+    "startTime": "2022-03-15T11:42:07.559Z",
+    "endTime": "2022-03-15T11:43:17.716Z"
+  }
+}
 ```
