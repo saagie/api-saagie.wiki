@@ -228,7 +228,7 @@ Response payload example :
 
 
 ```
-
+For the moment, the function returns an error even if it works
 
 
 ## Running an app
