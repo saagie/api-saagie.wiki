@@ -26,30 +26,36 @@ Response payload example :
    	"name": "test apps",
    	"description": "",
    	"countJobInstance": 0,
-   	"versions": [{"number": 1,
-     	"creationDate": "2022-04-27T09:48:46.867Z",
-     	"releaseNote": "",
-     	"runtimeVersion": None,
-     	"commandLine": None,
-     	"isMajor": False,
-     	"isCurrent": True,
-     	"dockerInfo": {"image": "saagie/",
-      	"dockerCredentialsId": None},
-     	"exposedPorts": [],
-     	"storagePaths": []}],
+   	"versions": [
+            {
+               "number": 1,
+     	       "creationDate": "2022-04-27T09:48:46.867Z",
+     	       "releaseNote": "",
+     	       "runtimeVersion": "None",
+     	       "commandLine": "None",
+     	       "isMajor": false,
+     	       "isCurrent": true,
+     	       "dockerInfo":{
+                      "image": "saagie/",
+      	              "dockerCredentialsId": "None"
+                },
+     	        "exposedPorts": [],
+     	        "storagePaths": []
+             }
+        ],
    	"category": "",
    	"technology": {"id": "36912c68-xxxx-xxxx-xxxx-b5ded8eb7b13"},
-   	"alerting": None,
+   	"alerting": "None",
    	"creationDate": "2022-04-27T09:48:46.867Z",
-   	"isDeletable": True,
+   	"isDeletable": true,
    	"graphPipelines": [],
    	"storageSizeInMB": 128,
-   	"doesUseGPU": False,
-   	"resources": None
+   	"doesUseGPU": false,
+   	"resources": "None"
       },
       {
         "id": "7bf350fc-xxxx-xxxx-xxxx-3bf9298b27fa",
-   	"name": "test apps",
+   	"name": "test apps2",
    	"description": "",
    	"countJobInstance": 0,
    	  ..........
@@ -79,30 +85,36 @@ Response payload example :
 {
    "labWebApp":
         {
-	"id": your_app_id,
+	"id": "your_app_id",
   	"name": "test apps",
   	"description": "",
   	"countJobInstance": 0,
-  	"versions": [{"number": 1,
-    	"creationDate": "2022-04-27T09:48:46.867Z",
-    	"releaseNote": "",
-    	"runtimeVersion": None,
-    	"commandLine": None,
-    	"isMajor": False,
-    	"isCurrent": True,
-    	"dockerInfo": {"image": "saagie/xxxx",
-     	"dockerCredentialsId": None},
-    	"exposedPorts": [],
-    	"storagePaths": []}],
+  	"versions": [
+             {
+                "number": 1,
+    	        "creationDate": "2022-04-27T09:48:46.867Z",
+    	        "releaseNote": "",
+    	        "runtimeVersion": "None",
+    	        "commandLine": "None",
+    	        "isMajor": false,
+    	        "isCurrent": true,
+    	        "dockerInfo": {
+                      "image": "saagie/xxxx",
+     	              "dockerCredentialsId": "None"
+                },
+    	        "exposedPorts": [],
+    	        "storagePaths": []
+             }
+        ],
   	"category": "",
   	"technology": {"id": "36912c68-xxxx-xxxx-xxxx-b5ded8eb7b13"},
-  	"alerting": None,
+  	"alerting": "None",
   	"creationDate": "2022-04-27T09:48:46.867Z",
-  	"isDeletable": True,
+  	"isDeletable": true,
   	"graphPipelines": [],
   	"storageSizeInMB": 128,
-  	"doesUseGPU": False,
-        "resources": None
+  	"doesUseGPU": false,
+        "resources": "None"
   	}
  }
 
@@ -128,7 +140,12 @@ Response payload example :
      "createJob": 
      {
 	"id": "befeacff-8b3b-4269-bf6d-73b5f369313a",
-  	"versions": [{"number": 1, "__typename": "JobVersion"}],
+  	"versions": [
+             {
+                 "number": 1, 
+                 "__typename": "JobVersion"
+              }
+         ],
   	"__typename": "Job"
      }
  }
@@ -156,7 +173,12 @@ Response payload example :
    "createJob": 
      {
 	"id": "2606b940-3537-40ac-8f3c-9f3f383b6bfe",
-  	"versions": [{"number": 1, "__typename": "JobVersion"}],
+  	"versions":[
+             {
+                "number": 1, 
+                "__typename": "JobVersion"
+             }
+        ],
   	"__typename": "Job"
      }
  }
@@ -183,7 +205,7 @@ Response payload example :
   	"description": "",
   	"creationDate": "2022-04-28T10:33:22.329Z",
   	"technology": {"id": "36912c68-d084-43b9-9fda-b5ded8eb7b13"},
-  	"alerting": None
+  	"alerting": "None"
   	}
  }
 
@@ -250,7 +272,7 @@ Response payload example :
   	"number": 1,
   	"status": "KILLING",
   	"startTime": "2022-04-28T10:48:35.331Z",
-  	"endTime": None,
+  	"endTime": "None",
   	"jobId": "2606b940-3537-40ac-8f3c-9f3f383b6bfe"
   	}
 }
