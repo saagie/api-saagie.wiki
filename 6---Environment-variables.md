@@ -2,12 +2,12 @@
 1. [Listing global environment variables](#Listing-global-environment-variables)
 2. [Creating global environment variables](#Creating-global-environment-variables)
 3. [Updating global environment variables](#Updating-global-environment-variables)
-4. [Creating/Updating global environment variables](#Creating-Updating-global-environment-variables)
+4. [Creating or updating global environment variables](#Creating-or-updating-global-environment-variables)
 5. [Deleting global environment variables](#Deleting-global-environment-variables)
 6. [Listing project environment variables](#Listing-project-environment-variables)
 7. [Creating project environment variables](#Creating-project-environment-variables)
 8. [Updating project environment variables](#Updating-project-environment-variables)
-9. [Creating/Updating project environment variables](#Creating-Updating-project-environment-variables)
+9. [Creating or updating project environment variables](#Creating-or-updating-project-environment-variables)
 10. [Deleting project environment variables](#Deleting-project-environment-variables)
 
 
@@ -91,7 +91,7 @@ Response payload example :
 }
 ```
 
-## Creating/Updating global environment variables
+## Creating or updating global environment variables
 
 **saagie.env_vars.create_or_update_global**
 
@@ -219,7 +219,7 @@ Response payload example :
 }
 ```
 
-## Creating/Updating project environment variables
+## Creating or updating project environment variables
 
 **saagie.env_vars.create_or_update_for_project**
 
