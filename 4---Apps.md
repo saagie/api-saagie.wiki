@@ -18,7 +18,7 @@ saagieapi.apps.list_for_project(project_id = your_project_id)
 
 ```
 Response payload example : 
-```json
+```python
 {
    "labWebApps":[
       {
@@ -80,7 +80,7 @@ saagieapi.apps.get_info(your_app_id)
 ```
 
 Response payload example : 
-```json
+```python
 
 {
    "labWebApp":
@@ -134,7 +134,7 @@ saagieapi.apps.create_from_scratch(project_id=your_project_id, app_name="App Exa
 ```
 
 Response payload example : 
-```json
+```python
 
 {
      "createJob": 
@@ -168,7 +168,7 @@ saagieapi.apps.create_from_catalog(project_id=your_project_id, app_name="App_Exa
 ```
 
 Response payload example : 
-```json
+```python
 {
    "createJob": 
      {
@@ -196,7 +196,7 @@ saagieapi.apps.edit(app_id="befeacff-8b3b-4269-bf6d-73b5f369313a",app_name= "App
 ```
 
 Response payload example : 
-```json
+```python
 {
    "editJob": 
    {
@@ -224,7 +224,7 @@ saagieapi.apps.delete(app_id=your_app_id)
 ```
 
 Response payload example : 
-```json
+```python
 
 
 ```
@@ -242,7 +242,7 @@ saagie.apps.run("befeacff-8b3b-4269-bf6d-73b5f369313a")
 ```
 
 Response payload example : 
-```json
+```python
 {
     "runJob":
     {
@@ -264,7 +264,7 @@ saagieapi.apps.stop(app_id=your_app_id)
 ```
 
 Response payload example : 
-```json
+```python
 {
     "stopJobInstance": 
        {
