@@ -24,7 +24,8 @@ saagieapi.env_vars.list_globals()
 
 Response payload example :
 ```python
-{"globalEnvironmentVariables": [
+{
+    "globalEnvironmentVariables": [
         {
             "id": "334c2e0e-e8ea-4639-911e-757bf36bc91b",
             "name": "TEST_PASSWORD",
@@ -62,8 +63,9 @@ saagieapi.env_vars.create_global(
 ```
 Response payload example :
 ```python
-{'saveEnvironmentVariable': {
-        'id': '069f3bf2-da1a-4106-acb4-3c7cc37367a3'
+{
+    "saveEnvironmentVariable": {
+        "id": "069f3bf2-da1a-4106-acb4-3c7cc37367a3"
     }
 }
 ```
@@ -86,8 +88,9 @@ saagieapi.env_vars.update_global(
 
 Response payload example :
 ```python
-{'saveEnvironmentVariable': {
-        'id': '069f3bf2-da1a-4106-acb4-3c7cc37367a3'
+{
+    "saveEnvironmentVariable": {
+        "id": "069f3bf2-da1a-4106-acb4-3c7cc37367a3"
     }
 }
 ```
@@ -110,8 +113,9 @@ saagieapi.env_vars.create_or_update_global(
 
 Response payload example :
 ```python
-{'saveEnvironmentVariable': {
-        'id': '069f3bf2-da1a-4106-acb4-3c7cc37367a3'
+{
+    "saveEnvironmentVariable": {
+        "id": "069f3bf2-da1a-4106-acb4-3c7cc37367a3"
     }
 }
 ```
@@ -131,7 +135,7 @@ saagieapi.env_vars.delete_global(
 
 Response payload example :
 ```python
-{'deleteEnvironmentVariable': True}
+{"deleteEnvironmentVariable": True}
 ```
 
 ## Listing project environment variables
@@ -145,11 +149,10 @@ saagieapi.env_vars.list_for_project(project_id="50033e21-83c2-4431-a723-d54c2693
 
 ```
 
-```
-
 Response payload example :
 ```python
-{"projectEnvironmentVariables": [
+{
+    "projectEnvironmentVariables": [
         {
             "id": "334c2e0e-e8ea-4639-911e-757bf36bc91b",
             "name": "TEST_PASSWORD",
@@ -189,8 +192,9 @@ saagieapi.env_vars.create_for_project(
 
 Response payload example :
 ```python
-{'saveEnvironmentVariable': {
-        'id': '8aaee333-a9f4-40f5-807a-44f8efa65a2f'
+{
+    "saveEnvironmentVariable": {
+        "id": "8aaee333-a9f4-40f5-807a-44f8efa65a2f"
     }
 }
 ```
@@ -214,8 +218,9 @@ saagieapi.env_vars.update_for_project(
 
 Response payload example :
 ```python
-{'saveEnvironmentVariable': {
-        'id': '8aaee333-a9f4-40f5-807a-44f8efa65a2f'
+{
+    "saveEnvironmentVariable": {
+        "id": "8aaee333-a9f4-40f5-807a-44f8efa65a2f"
     }
 }
 ```
@@ -239,8 +244,9 @@ saagieapi.env_vars.create_or_update_for_project(
 
 Response payload example :
 ```python
-{'saveEnvironmentVariable': {
-        'id': '8aaee333-a9f4-40f5-807a-44f8efa65a2f'
+{
+    "saveEnvironmentVariable": {
+        "id": "8aaee333-a9f4-40f5-807a-44f8efa65a2f"
     }
 }
 ```
@@ -261,5 +267,5 @@ saagieapi.env_vars.delete_for_project(
 
 Response payload example :
 ```python
-{'deleteEnvironmentVariable': True}
+{"deleteEnvironmentVariable": True}
 ```
