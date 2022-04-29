@@ -13,7 +13,7 @@ saagieapi.get_cluster_capacity()
 
 ```
 Response payload example : 
-```json
+```python
 {
    "getClusterCapacity":[
       {
@@ -47,7 +47,7 @@ saagieapi.get_repositories_info()
 
 ```
 Response payload example : 
-```json
+```python
 {
    "repositories":[
       {
@@ -57,19 +57,19 @@ Response payload example :
             {
                "id":"5cbb55aa-8ce9-449b-b0b9-64cc6781ea89",
                "label":"R",
-               "available":true,
+               "available":True,
                "__typename":"JobTechnology"
             },
             {
                "id":"36912c68-d084-43b9-9fda-b5ded8eb7b13",
                "label":"Docker image",
-               "available":true,
+               "available":True,
                "__typename":"AppTechnology"
             },
             {
                "id":"1d117fb6-0697-438a-b419-a69e0e7406e8",
                "label":"Spark",
-               "available":true,
+               "available":True,
                "__typename":"SparkTechnology"
             }
          ]
@@ -81,7 +81,7 @@ Response payload example :
             {
                "id":"034c28d7-c21f-4d7c-8dd9-7d09bc02f33f",
                "label":"ShinyProxy",
-               "available":true,
+               "available":True,
                "__typename":"AppTechnology"
             }
          ]
