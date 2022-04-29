@@ -19,12 +19,12 @@ saagieapi.docker_credentials.list_for_project(project_id="860b8dc8-e734-4c98-b2e
 
 ```
 Response payload example : 
-```json
+```python
 {
    "allDockerCredentials":[
       {
          "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
-         "registry":"None",
+         "registry":None,
          "username":"myuser",
          "lastUpdate":"2022-04-26T14:20:17.118Z",
          "jobs":[
@@ -46,11 +46,11 @@ saagieapi.docker_credentials.get_info(project_id="860b8dc8-e734-4c98-b2e7-f9ec32
 
 ```
 Response payload example : 
-```
+```python
 {
    "dockerCredentials":{
       "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
-      "registry":"None",
+      "registry":None,
       "username":"myuser",
       "lastUpdate":"2022-04-27T08:15:41.023Z",
       "jobs":[
@@ -71,10 +71,10 @@ saagieapi.docker_credentials.get_info_for_username(project_id="860b8dc8-e734-4c9
 
 ```
 Response payload example : 
-```
+```python
 {
          "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
-         "registry":"None",
+         "registry":None,
          "username":"myuser",
          "lastUpdate":"2022-04-26T14:20:17.118Z",
          "jobs":[
@@ -94,11 +94,11 @@ saagieapi.docker_credentials.upgrade(project_id="860b8dc8-e734-4c98-b2e7-f9ec32a
 
 ```
 Response payload example : 
-```
+```python
 {
    "updateDockerCredentials":{
       "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
-      "registry":"None",
+      "registry":None,
       "username":"myuser",
       "lastUpdate":"2022-04-26T14:20:17.138482Z[UTC]"
    }
@@ -116,11 +116,11 @@ saagieapi.docker_credentials.upgrade_for_username(project_id="860b8dc8-e734-4c98
 
 ```
 Response payload example : 
-```
+```python
 {
    "updateDockerCredentials":{
       "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
-      "registry":"None",
+      "registry":None,
       "username":"myuser",
       "lastUpdate":"2022-04-26T14:20:17.138482Z[UTC]"
    }
@@ -138,11 +138,11 @@ saagieapi.docker_credentials.create(project_id="860b8dc8-e734-4c98-b2e7-f9ec32ab
 
 ```
 Response payload example : 
-```
+```python
 {
    "createDockerCredentials":{
       "id":"0cb2662f-84eb-4a7d-93cb-2340f7773bce",
-      "registry":"None",
+      "registry":None,
       "username":"myuser",
       "lastUpdate":"2022-04-26T14:20:17.138482Z[UTC]"
    }
@@ -160,7 +160,7 @@ saagieapi.docker_credentials.delete(project_id="860b8dc8-e734-4c98-b2e7-f9ec32ab
 
 ```
 Response payload example : 
-```
+```python
 {'deleteDockerCredentials': True}
 ```
 
