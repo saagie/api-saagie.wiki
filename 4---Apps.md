@@ -31,13 +31,13 @@ Response payload example :
                "number": 1,
      	       "creationDate": "2022-04-27T09:48:46.867Z",
      	       "releaseNote": "",
-     	       "runtimeVersion": "None",
-     	       "commandLine": "None",
-     	       "isMajor": false,
-     	       "isCurrent": true,
+     	       "runtimeVersion": None,
+     	       "commandLine": None,
+     	       "isMajor": False,
+     	       "isCurrent": True,
      	       "dockerInfo":{
                       "image": "saagie/",
-      	              "dockerCredentialsId": "None"
+      	              "dockerCredentialsId": None
                 },
      	        "exposedPorts": [],
      	        "storagePaths": []
@@ -45,13 +45,13 @@ Response payload example :
         ],
    	"category": "",
    	"technology": {"id": "36912c68-xxxx-xxxx-xxxx-b5ded8eb7b13"},
-   	"alerting": "None",
+   	"alerting": None,
    	"creationDate": "2022-04-27T09:48:46.867Z",
-   	"isDeletable": true,
+   	"isDeletable": True,
    	"graphPipelines": [],
    	"storageSizeInMB": 128,
-   	"doesUseGPU": false,
-   	"resources": "None"
+   	"doesUseGPU": False,
+   	"resources": None
       },
       {
         "id": "7bf350fc-xxxx-xxxx-xxxx-3bf9298b27fa",
@@ -94,13 +94,13 @@ Response payload example :
                 "number": 1,
     	        "creationDate": "2022-04-27T09:48:46.867Z",
     	        "releaseNote": "",
-    	        "runtimeVersion": "None",
-    	        "commandLine": "None",
-    	        "isMajor": false,
-    	        "isCurrent": true,
+    	        "runtimeVersion": None,
+    	        "commandLine": None,
+    	        "isMajor": False,
+    	        "isCurrent": True,
     	        "dockerInfo": {
                       "image": "saagie/xxxx",
-     	              "dockerCredentialsId": "None"
+     	              "dockerCredentialsId": None
                 },
     	        "exposedPorts": [],
     	        "storagePaths": []
@@ -108,13 +108,13 @@ Response payload example :
         ],
   	"category": "",
   	"technology": {"id": "36912c68-xxxx-xxxx-xxxx-b5ded8eb7b13"},
-  	"alerting": "None",
+  	"alerting": None,
   	"creationDate": "2022-04-27T09:48:46.867Z",
-  	"isDeletable": true,
+  	"isDeletable": True,
   	"graphPipelines": [],
   	"storageSizeInMB": 128,
-  	"doesUseGPU": false,
-        "resources": "None"
+  	"doesUseGPU": False,
+        "resources": None
   	}
  }
 
@@ -205,7 +205,7 @@ Response payload example :
   	"description": "",
   	"creationDate": "2022-04-28T10:33:22.329Z",
   	"technology": {"id": "36912c68-d084-43b9-9fda-b5ded8eb7b13"},
-  	"alerting": "None"
+  	"alerting": None
   	}
  }
 
@@ -272,7 +272,7 @@ Response payload example :
   	"number": 1,
   	"status": "KILLING",
   	"startTime": "2022-04-28T10:48:35.331Z",
-  	"endTime": "None",
+  	"endTime": None,
   	"jobId": "2606b940-3537-40ac-8f3c-9f3f383b6bfe"
   	}
 }
