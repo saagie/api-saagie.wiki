@@ -143,7 +143,7 @@ saagieapi.jobs.get_info(job_id="f5fce22d-2152-4a01-8c6a-4c2eb4808b6d", instances
 
 ```
 Response payload example :
-```json
+```python
 {
    "job": {
       "id": "f5fce22d-2152-4a01-8c6a-4c2eb4808b6d",
@@ -204,7 +204,7 @@ saagieapi.jobs.get_instance(job_instance_id="befe73b2-81ab-418f-bc2f-9d012102a89
 
 ```
 Response payload example :
-```json
+```python
 {
    "jobInstance":{
       "id":"befe73b2-81ab-418f-bc2f-9d012102a895",
@@ -246,7 +246,7 @@ saagieapi.jobs.create(job_name="my job",
                    )
 ```
 Response payload example :
-```json
+```python
 {
    "data":{
       "createJob":{
@@ -282,7 +282,7 @@ saagieapi.jobs.edit(job_id="60f46dce-c869-40c3-a2e5-1d7765a806db",
 
 ```
 Response payload example :
-```json
+```python
 {
    "editJob":{
       "id":"60f46dce-c869-40c3-a2e5-1d7765a806db",
@@ -329,7 +329,7 @@ saagieapi.jobs.upgrade(job_id="60f46dce-c869-40c3-a2e5-1d7765a806db",
 
 ```
 Response payload example :
-```json
+```python
 {
    "data":{
       "addJobVersion":{
@@ -355,7 +355,7 @@ saagieapi.jobs.upgrade_by_name(job_name="my job",
                     )
 ```
 Response payload example :
-```json
+```python
 {
    "data":{
       "addJobVersion":{
@@ -376,7 +376,7 @@ saagieapi.jobs.delete(job_id="f5fce22d-2152-4a01-8c6a-4c2eb4808b6d")
 
 ```
 Response payload example :
-```json
+```python
 {
    "deleteJob":True
 }
@@ -392,7 +392,7 @@ saagieapi.jobs.run(job_id="f5fce22d-2152-4a01-8c6a-4c2eb4808b6d")
 
 ```
 Response payload example :
-```json
+```python
 {
    "runJob":{
       "id":"5b9fc971-1c4e-4e45-a978-5851caef0162",
@@ -428,7 +428,7 @@ saagieapi.jobs.stop(job_instance_id="8e9b9f16-4a5d-4188-a967-1a96b88e4358")
 
 ```
 Response payload example :
-```json
+```python
 {
    "stopJobInstance":{
       "id":"8e9b9f16-4a5d-4188-a967-1a96b88e4358",
