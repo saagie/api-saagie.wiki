@@ -23,7 +23,7 @@ saagieapi.pipelines.list_for_project(project_id="860b8dc8-e634-4c98-b2e7-f9ec32a
 
 ```
 Response payload example : 
-```json
+```python
 {
   "project": {
     "pipelines": [
@@ -36,11 +36,11 @@ Response payload example :
         "instances": [],
         "creationDate": "2022-01-31T10:36:42.327Z",
         "creator": "john.doe",
-        "isScheduled": false,
+        "isScheduled": False,
         "cronScheduling": null,
         "scheduleStatus": null,
         "scheduleTimezone": "UTC",
-        "isLegacyPipeline": false
+        "isLegacyPipeline": False
       },
       {
         "id": "9a2642df-550c-4c69-814f-1008f177b0e1",
@@ -64,11 +64,11 @@ Response payload example :
         ],
         "creationDate": "2022-02-03T14:41:39.422Z",
         "creator": "john.doe",
-        "isScheduled": false,
+        "isScheduled": False,
         "cronScheduling": null,
         "scheduleStatus": null,
         "scheduleTimezone": "UTC",
-        "isLegacyPipeline": false
+        "isLegacyPipeline": False
       }
     ]
   }
@@ -103,7 +103,7 @@ saagieapi.pipelines.get_info(pipeline_id="5d1999f5-fa70-47d9-9f41-55ad48333629")
 
 ```
 Response payload example : 
-```json
+```python
 {
   "graphPipeline": {
     "id": "5d1999f5-fa70-47d9-9f41-55ad48333629",
@@ -114,11 +114,11 @@ Response payload example :
     "instances": [],
     "creationDate": "2022-01-31T10:36:42.327Z",
     "creator": "john.doe",
-    "isScheduled": false,
+    "isScheduled": False,
     "cronScheduling": null,
     "scheduleStatus": null,
     "scheduleTimezone": "UTC",
-    "isLegacyPipeline": false
+    "isLegacyPipeline": False
   }
 }
 ```
@@ -134,7 +134,7 @@ saagieapi.pipelines.get_instance(pipeline_instance_id="cc11c32a-66c5-43ad-b176-4
 
 ```
 Response payload example : 
-```json
+```python
 {
   "pipelineInstance": {
     "id": "cc11c32a-66c5-43ad-b176-444cee7079ff",
@@ -176,7 +176,7 @@ saagie.pipelines.create_graph(project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771",
 
 ```
 Response payload example : 
-```json
+```python
 {
   "createGraphPipeline": {
     "id": "ca79c5c8-2e57-4a35-bcfc-5065f0ee901c"
@@ -195,14 +195,14 @@ saagieapi.pipelines.edit(pipeline_id="ca79c5c8-2e57-4a35-bcfc-5065f0ee901c", nam
 
 ```
 Response payload example : 
-```json
+```python
 {
    "editPipeline":{
       "id":"ca79c5c8-2e57-4a35-bcfc-5065f0ee901c",
       "name":"Amazing Pipeline 2",
       "description":"",
-      "alerting":"None",
-      "isScheduled":true,
+      "alerting":None,
+      "isScheduled":True,
       "cronScheduling":"0 0 1 * *",
       "scheduleTimezone":"UTC"
    }
@@ -237,7 +237,7 @@ saagie.pipelines.upgrade(pipeline_id="ca79c5c8-2e57-4a35-bcfc-5065f0ee901c", gra
 
 ```
 Response payload example : 
-```json
+```python
 {
    "addGraphPipelineVersion":{
       "number":4,
@@ -271,8 +271,8 @@ Response payload example :
       },
       "creationDate":"2022-04-28T15:35:32.381215Z[UTC]",
       "creator":"john.doe",
-      "isCurrent":true,
-      "isMajor":false
+      "isCurrent":True,
+      "isMajor":False
    }
 }
 ```
@@ -288,7 +288,7 @@ saagieapi.pipelines.run(pipeline_id="ca79c5c8-2e57-4a35-bcfc-5065f0ee901c")
 
 ```
 Response payload example : 
-```json
+```python
 {
    "runPipeline":{
       "id":"975253ea-1b91-4633-acdf-dd9b09d53b18",
@@ -309,7 +309,7 @@ saagieapi.pipelines.run_with_callback(pipeline_id="ca79c5c8-2e57-4a35-bcfc-5065f
 ```
 
 Response payload example : 
-```json
+```python
 "SUCCEEDED"
 ```
 
@@ -324,14 +324,14 @@ saagie.pipelines.stop(pipeline_instance_id )
 
 ```
 Response payload example : 
-```json
+```python
 {
    "stopPipelineInstance":{
       "id":"0a83faaa-c4e9-4141-82d0-c434fcfb0f10",
       "number":1,
       "status":"KILLING",
       "startTime":"2022-04-28T14:30:17.734Z",
-      "endTime":"None",
+      "endTime":None,
       "pipelineId":"ca79c5c8-2e57-4a35-bcfc-5065f0ee901c"
    }
 }
@@ -346,9 +346,9 @@ Example :
 pipeline_instance_id = saagieapi.pipelines.delete(pipeline_id="ca79c5c8-2e57-4a35-bcfc-5065f0ee901c")
 ```
 Response payload example : 
-```json
+```python
 {
-   "deletePipeline":true
+   "deletePipeline":True
 }
 ```
 
