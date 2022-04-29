@@ -212,7 +212,7 @@ Response payload example :
 Example :
 
 ```python
-saagie.jobs.create(job_name="my job",
+saagieapi.jobs.create(job_name="my job",
                    project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771",
                    file="/tmp/test.py",
                    description='My description',
@@ -332,7 +332,7 @@ Response payload example :
 Example :
 
 ```python
-saagie.jobs.upgrade_by_name(job_name="my job",
+saagieapi.jobs.upgrade_by_name(job_name="my job",
                    project_name="My project",
                     use_previous_artifact=True,
                     runtime_version='3.8',
