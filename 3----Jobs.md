@@ -30,7 +30,7 @@ Response payload example :
          "id": "fc7b6f52-5c3e-45bb-9a5f-a34bcea0fc10",
          "name": "Python test job 1",
          "description": "Amazing python job",
-         "alerting": "None",
+         "alerting": None,
          "countJobInstance": 0,
          "instances": [
 
@@ -40,35 +40,35 @@ Response payload example :
                "releaseNote": "",
                "runtimeVersion": "3.7",
                "commandLine": "python {file} arg1 arg2",
-               "isMajor": false
+               "isMajor": False
             }
          ],
          "category": "Extraction",
          "technology": {
             "id": "0db6d0a7-ad4b-45cd-8082-913a192daa25"
          },
-         "isScheduled": false,
-         "cronScheduling": "None",
+         "isScheduled": False,
+         "cronScheduling": None,
          "scheduleTimezone": "UTC",
-         "scheduleStatus": "None",
-         "isStreaming": false,
+         "scheduleStatus": None,
+         "isStreaming": False,
          "creationDate": "2022-04-26T12:08:15.286Z",
-         "migrationStatus": "None",
-         "migrationProjectId": "None",
-         "isDeletable": true,
+         "migrationStatus": None,
+         "migrationProjectId": None,
+         "isDeletable": True,
          "pipelines": [
 
          ],
          "graphPipelines": [
 
          ],
-         "resources": "None"
+         "resources": None
       },
       {
          "id": "e92ed170-50d6-4041-bba9-098a8e16f444",
          "name": "Python test job 2",
          "description": "Amazing python job 2",
-         "alerting": "None",
+         "alerting": None,
          "countJobInstance": 2,
          "instances": [
             {
@@ -89,29 +89,29 @@ Response payload example :
                "releaseNote": "",
                "runtimeVersion": "3.7",
                "commandLine": "python {file} arg1 arg2",
-               "isMajor": false
+               "isMajor": False
             }
          ],
          "category": "Extraction",
          "technology": {
             "id": "0db6d0a7-ad4b-45cd-8082-913a192daa25"
          },
-         "isScheduled": false,
-         "cronScheduling": "None",
+         "isScheduled": False,
+         "cronScheduling": None,
          "scheduleTimezone": "UTC",
-         "scheduleStatus": "None",
-         "isStreaming": false,
+         "scheduleStatus": None,
+         "isStreaming": False,
          "creationDate": "2022-04-19T13:13:09.091Z",
-         "migrationStatus": "None",
-         "migrationProjectId": "None",
-         "isDeletable": true,
+         "migrationStatus": None,
+         "migrationProjectId": None,
+         "isDeletable": True,
          "pipelines": [
 
          ],
          "graphPipelines": [
 
          ],
-         "resources": "None"
+         "resources": None
       }
    ]
 }
@@ -149,7 +149,7 @@ Response payload example :
       "id": "f5fce22d-2152-4a01-8c6a-4c2eb4808b6d",
       "name": "Python test job",
       "description": "Amazing python job",
-      "alerting": "None",
+      "alerting": None,
       "countJobInstance": 5,
       "instances": [
             {
@@ -170,26 +170,26 @@ Response payload example :
             "releaseNote": "",
             "runtimeVersion": "3.7",
             "commandLine": "python {file} arg1 arg2",
-            "isMajor": false
+            "isMajor": False
          }
       ],
       "category": "Extraction",
       "technology": {
          "id": "0db6d0a7-ad4b-45cd-8082-913a192daa25"
       },
-      "isScheduled": false,
-      "cronScheduling": "None",
-      "scheduleStatus": "None",
+      "isScheduled": False,
+      "cronScheduling": None,
+      "scheduleStatus": None,
       "scheduleTimezone": "UTC",
-      "isStreaming": false,
+      "isStreaming": False,
       "creationDate": "2022-04-26T08:16:20.681Z",
-      "migrationStatus": "None",
-      "migrationProjectId": "None",
-      "isDeletable": true,
+      "migrationStatus": None,
+      "migrationProjectId": None,
+      "isDeletable": True,
       "graphPipelines": [
 
       ],
-      "resources": "None"
+      "resources": None
    }
 }
 ```
@@ -213,8 +213,8 @@ Response payload example :
          "releaseNote":"",
          "runtimeVersion":"3.7",
          "commandLine":"python {file} arg1 arg2",
-         "isMajor":false,
-         "doesUseGPU":false
+         "isMajor":False,
+         "doesUseGPU":False
       }
    }
 }
@@ -288,7 +288,7 @@ Response payload example :
       "id":"60f46dce-c869-40c3-a2e5-1d7765a806db",
       "name":"newname",
       "description":"new desc",
-      "isScheduled":true,
+      "isScheduled":True,
       "cronScheduling":"0 * * * *",
       "scheduleTimezone":"Europe/Paris",
       "resources":{
@@ -298,7 +298,7 @@ Response payload example :
          },
          "memory":{
             "request":2.0,
-            "limit":"None"
+            "limit":None
          }
       },
       "alerting":{
@@ -378,7 +378,7 @@ saagieapi.jobs.delete(job_id="f5fce22d-2152-4a01-8c6a-4c2eb4808b6d")
 Response payload example :
 ```json
 {
-   "deleteJob":true
+   "deleteJob":True
 }
 ```
 ## Running a job
@@ -435,7 +435,7 @@ Response payload example :
       "number":17,
       "status":"KILLING",
       "startTime":"2022-04-29T08:38:49.344Z",
-      "endTime":"None",
+      "endTime":None,
       "jobId":"e92ed472-50d6-4041-bba9-098a8e16f444"
    }
 }
