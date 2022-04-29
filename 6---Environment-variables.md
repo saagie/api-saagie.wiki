@@ -21,6 +21,7 @@ Example :
 saagieapi.env_vars.list_globals()
 
 ```
+
 Response payload example :
 ```python
 {"globalEnvironmentVariables": [
@@ -91,7 +92,7 @@ Response payload example :
 }
 ```
 
-## Creating or updating global environment variables
+## Creating or updating global environment variables
 
 **saagie.env_vars.create_or_update_global**
 
