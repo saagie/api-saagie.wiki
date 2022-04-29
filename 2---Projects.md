@@ -18,7 +18,7 @@ saagieapi.projects.list()
 
 ```
 Response payload example : 
-```json
+```python
 {
    "projects":[
       {
@@ -68,7 +68,7 @@ saagieapi.projects.get_info("8321e13c-892a-4481-8552-5be4d6cc5df4")
 
 ```
 Response payload example : 
-```json
+```python
 {
    "project":{
       "name":"Project A",
@@ -91,7 +91,7 @@ saagieapi.projects.get_jobs_technologies("8321e13c-892a-4481-8552-5be4d6cc5df4")
 
 ```
 Response payload example : 
-```json
+```python
 {
    "technologiesByCategory":[
       {
@@ -139,7 +139,7 @@ saagieapi.projects.get_apps_technologies("8321e13c-892a-4481-8552-5be4d6cc5df4")
 
 ```
 Response payload example : 
-```json
+```python
 {
    "appTechnologies":[
       {
@@ -174,7 +174,7 @@ saagieapi.projects.create(name="Project A",
 
 ```
 Response payload example : 
-```json
+```python
 {
    "createProject":{
       "id":"8321e13c-892a-4481-8552-5be4d6cc5df4",
@@ -196,7 +196,7 @@ saagieapi.projects.delete("8321e13c-892a-4481-8552-5be4d6cc5df4")
 ```
 
 Response payload example : 
-```json
+```python
 {
    "archiveProject":True
 }
