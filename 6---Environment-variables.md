@@ -13,7 +13,7 @@ saagieapi.env_vars.list_globals()
 
 ```
 Response payload example : 
-```json
+```python
 {"globalEnvironmentVariables": [
         {"id": "334c2e0e-e8ea-4639-911e-757bf36bc91b",
         "name": "TEST_PASSWORD",
