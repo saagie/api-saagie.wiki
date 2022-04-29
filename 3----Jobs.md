@@ -19,7 +19,7 @@
 Example :
 
 ```python
-saagieapi.jobs.list_for_project(project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771")
+saagieapi.jobs.list_for_project(project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771", instances_limit=2)
 
 ```
 Response payload example :
@@ -139,7 +139,7 @@ f5fce22d-2152-4a01-8c6a-4c2eb4808b6d
 Example :
 
 ```python
-saagieapi.jobs.get_info(job_id="f5fce22d-2152-4a01-8c6a-4c2eb4808b6d")
+saagieapi.jobs.get_info(job_id="f5fce22d-2152-4a01-8c6a-4c2eb4808b6d", instances_limit=2)
 
 ```
 Response payload example :
@@ -150,7 +150,21 @@ Response payload example :
       "name": "Python test job",
       "description": "Amazing python job",
       "alerting": "None",
-      "countJobInstance": 0,
+      "countJobInstance": 5,
+      "instances": [
+            {
+               "id": "61f6175a-fd38-4fac-9fa9-a7b63554f14e",
+               "status": "SUCCEEDED",
+               "startTime": "2022-04-19T13:46:40.045Z",
+               "endTime": "2022-04-19T13:46:47.708Z"
+            },
+            {
+               "id": "befe73b2-81ab-418f-bc2f-9d012102a895",
+               "status": "SUCCEEDED",
+               "startTime": "2022-04-19T13:45:49.783Z",
+               "endTime": "2022-04-19T13:45:57.388Z"
+            }
+         ],
       "versions": [
          {
             "releaseNote": "",
