@@ -230,7 +230,6 @@ saagieapi.projects.edit(project_id="8321e13c-892a-4481-8552-5be4d6cc5df4",
                         jobs_technologies_allowed={"saagie": ["python", "r"]},
                         apps_technologies_allowed={"saagie": ["kibana"]}
                        )
-)
 
 ```
 Response payload example : 
