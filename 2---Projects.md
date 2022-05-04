@@ -4,8 +4,10 @@
 3. [Getting project information](#Getting-project-information)
 4. [Getting project available jobs technologies](#Getting-project-available-jobs-technologies)
 5. [Getting project available apps technologies](#Getting-project-available-apps-technologies)
-6. [Creating a project](#Creating-a-project)
-7. [Deleting a project](#Deleting-a-project)
+6. [Getting project rights](#Getting-project-rights)
+7. [Creating a project](#Creating-a-project)
+8. [Editing a project](#editing-a-project)
+9. [Deleting a project](#Deleting-a-project)
 
 ## Listing projects
 
@@ -152,6 +154,35 @@ Response payload example :
 }
 ```
 
+## Getting project rights
+
+**saagieapi.projects.get_rights**
+
+Example : 
+
+```python
+saagieapi.projects.get_rights("8321e13c-892a-4481-8552-5be4d6cc5df4")
+
+
+```
+Response payload example : 
+```python
+{
+    "rights": [
+      {
+        "name": "my_group_1",
+        "role": "ROLE_PROJECT_MANAGER",
+        "isAllProjects": true
+      },
+      {
+        "name": "my_group_2",
+        "role": "ROLE_PROJECT_VIEWER",
+        "isAllProjects": true
+      }]
+}
+```
+
+
 ## Creating a project
 
 Creates a project with all the job technologies and the app technologies of the official Saagie catalog if no technologies are specified.
@@ -179,6 +210,35 @@ Response payload example :
    "createProject":{
       "id":"8321e13c-892a-4481-8552-5be4d6cc5df4",
       "name":"Project A",
+      "creator":"john.doe"
+   }
+}
+```
+
+## Editing a project
+
+**saagieapi.projects.edit**
+
+Example : 
+
+```python
+saagieapi.projects.edit(project_id="8321e13c-892a-4481-8552-5be4d6cc5df4",
+                        name="new Project A",  # new name of the project
+                        group="my-group-2",  # name of the group to add the given role to
+                        role="Editor",  # role to give to the given group on the project(Manager, Editor, Viewer)
+                        description="new Project A",
+                        jobs_technologies_allowed={"saagie": ["python", "r"]},
+                        apps_technologies_allowed={"saagie": ["kibana"]}
+                       )
+)
+
+```
+Response payload example : 
+```python
+{
+   "editProject":{
+      "id":"8321e13c-892a-4481-8552-5be4d6cc5df4",
+      "name":"new Project A",
       "creator":"john.doe"
    }
 }
