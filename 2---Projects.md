@@ -193,8 +193,7 @@ Example :
 
 ```python
 saagieapi.projects.create(name="Project A",
-                          group="my-group",  # name of the group to add the given role to
-                          role="Manager",  # role to give to the given group on the project(Manager, Editor, Viewer)
+                          groups_and_roles=[{"group1": "Editor"}, {"group2": "Manager"}],
                           description="Project A",
                           jobs_technologies_allowed={"saagie": ["python", "java/scala"],
                                                      "saagie community": ["spark for aws"]},
