@@ -260,7 +260,7 @@ Response payload example :
 Example : 
 
 ```python
-saagieapi.apps.stop(app_id=your_app_id)
+saagieapi.apps.stop(app_instance_id=your_app_instance_id)
 ```
 
 Response payload example : 
