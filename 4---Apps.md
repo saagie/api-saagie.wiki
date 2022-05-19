@@ -20,49 +20,60 @@ saagieapi.apps.list_for_project(project_id = your_project_id)
 Response payload example : 
 ```python
 {
-   "labWebApps":[
-      {
-        "id": "7bf350fc-xxxx-xxxx-xxxx-3bf9298b27fa",
-   	"name": "test apps",
-   	"description": "",
-   	"countJobInstance": 0,
-   	"versions": [
-            {
-               "number": 1,
-     	       "creationDate": "2022-04-27T09:48:46.867Z",
-     	       "releaseNote": "",
-     	       "runtimeVersion": None,
-     	       "commandLine": None,
-     	       "isMajor": False,
-     	       "isCurrent": True,
-     	       "dockerInfo":{
-                      "image": "saagie/",
-      	              "dockerCredentialsId": None
-                },
-     	        "exposedPorts": [],
-     	        "storagePaths": []
-             }
-        ],
-   	"category": "",
-   	"technology": {"id": "36912c68-xxxx-xxxx-xxxx-b5ded8eb7b13"},
-   	"alerting": None,
-   	"creationDate": "2022-04-27T09:48:46.867Z",
-   	"isDeletable": True,
-   	"graphPipelines": [],
-   	"storageSizeInMB": 128,
-   	"doesUseGPU": False,
-   	"resources": None
-      },
-      {
-        "id": "7bf350fc-xxxx-xxxx-xxxx-3bf9298b27fa",
-   	"name": "test apps2",
-   	"description": "",
-   	"countJobInstance": 0,
-   	  ..........
-   	  ..........
-      }
-   ]
+    "labWebApps": [
+        {
+            "id": "7bf350fc-xxxx-xxxx-xxxx-3bf9298b27fa",
+            "name": "test apps",
+            "description": "",
+            "countJobInstance": 0,
+            'instances': [{'id': '56c6b19f-9890-4762-b682-e9c569b3d631',
+                           'status': 'KILLED',
+                           'statusDetails': None,
+                           'startTime': '2022-03-21T11:10:01.497Z',
+                           'endTime': '2022-03-25T13:30:14.615Z'},
+                          {'id': 'be94118b-7aa9-4aae-8652-93bdc2c5a24f',
+                           'status': 'KILLED',
+                           'statusDetails': None,
+                           'startTime': '2022-03-21T11:09:11.293Z',
+                           'endTime': '2022-03-21T11:09:55.46Z'}],
+            "versions": [
+                {
+                    "number": 1,
+                    "creationDate": "2022-04-27T09:48:46.867Z",
+                    "releaseNote": "",
+                    "runtimeVersion": None,
+                    "commandLine": None,
+                    "isMajor": False,
+                    "isCurrent": True,
+                    "dockerInfo": {
+                        "image": "saagie/",
+                        "dockerCredentialsId": None
+                    },
+                    "exposedPorts": [],
+                    "storagePaths": []
+                }
+            ],
+            "category": "",
+            "technology": {"id": "36912c68-xxxx-xxxx-xxxx-b5ded8eb7b13"},
+            "alerting": None,
+            "creationDate": "2022-04-27T09:48:46.867Z",
+            "isDeletable": True,
+            "graphPipelines": [],
+            "storageSizeInMB": 128,
+            "doesUseGPU": False,
+            "resources": None
+        },
+        {
+            "id": "7bf350fc-xxxx-xxxx-xxxx-3bf9298b27fa",
+            "name": "test apps2",
+            "description": "",
+            "countJobInstance": 0,
+            ..........
+                ..........
+        }
+    ]
 }
+
 
 ```
 
