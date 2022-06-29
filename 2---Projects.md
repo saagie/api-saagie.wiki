@@ -200,7 +200,6 @@ saagieapi.projects.create(name="Project A",
                           apps_technologies_allowed={"saagie": ["grafana"],
                                                      "saagie community": ["superset"]}
                           )
-)
 
 ```
 Response payload example : 
