@@ -1,11 +1,11 @@
-1. [Listing apps in project](#Listing-apps_in_project)
+1. [Listing apps in project](#Listing-apps-in-project)
 2. [Getting apps information](#Getting-apps-information)
-3. [Creating app from Docker image](#Creating_app_from_Docker_image)
-4. [Creating app from catalog](#Creating_app_from_catalog)
-5. [Editing an app](#Edit_an_app)
+3. [Creating app from Docker image](#Creating-app-from-Docker-image)
+4. [Creating app from catalog](#Creating-app-from-catalog)
+5. [Editing an app](#Edit-an-app)
 6. [Deleting an app](#Deleting-an-app)
-7. [Running an app](#Run-an-app)
-7. [Stopping an app](#Stop-an-app)
+7. [Running an app](#Running-an-app)
+7. [Stopping an app](#Stopping-an-app)
 
 ## Listing apps in project
 
@@ -79,7 +79,7 @@ Response payload example :
 
 
 
-## Get apps information
+## Getting apps information
 
 **saagieapi.apps.get_info**
 
@@ -98,7 +98,7 @@ Response payload example :
             "id": "your_app_id",
             "name": "test apps",
             "description": "",
-            "countJobInstance": 0,
+            "countJobInstance": 2,
             'instances': [{'id': '56c6b19f-9890-4762-b682-e9c569b3d631',
                            'status': 'KILLED',
                            'statusDetails': None,
