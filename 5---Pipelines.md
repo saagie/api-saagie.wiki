@@ -1,15 +1,16 @@
 
-1. [Listing pipelines for a project](#Listing-pipelines-project)
-2. [Getting pipeline id from project name and pipeline name](#Getting-pipeline-id-from-name)
-3. [Getting pipeline information](#Getting-pipeline-info)
-4. [Getting pipeline instance information](#Getting-pipeline-instance-info)
+1. [Listing pipelines for a project](#Listing-pipelines-for-a-project)
+2. [Getting pipeline id from project name and pipeline name](#Getting-pipeline-id-from-project-name-and-pipeline-name)
+3. [Getting pipeline information](#Getting-pipeline-information)
+4. [Getting pipeline instance information](#Getting-pipeline-instance-information)
 5. [Creating a pipeline](#Creating-a-pipeline)
-6. [Edit a pipeline](#Edit-a-pipeline)
-7. [Upgrade a pipeline](#Upgrade-a-pipeline)
-8. [Run a pipeline](#Run-a-pipeline)
-9. [Run with callback a pipeline](#Run-with-callback-a-pipeline)
-10. [Stop a pipeline](#Stop-a-pipeline)
-11. [Delete a pipeline](#Delete-a-pipeline)
+6. [Editing a pipeline](#Editing-a-pipeline)
+7. [Upgrading a pipeline](#Upgrading-a-pipeline)
+8. [Running a pipeline](#Running-a-pipeline)
+9. [Running with callback a pipeline](#Running-with-callback-a-pipeline)
+10. [Stopping a pipeline](#Stopping-a-pipeline)
+11. [Deleting a pipeline](#Deleting-a-pipeline)
+12. [Exporting a pipeline](#Exporting-a-pipeline)
 
 
 ## Listing pipelines for a project
@@ -34,6 +35,22 @@ Response payload example :
         "alerting": null,
         "pipelineInstanceCount": 0,
         "instances": [],
+        "versions": [{"number": 1,
+                      "releaseNote": None,
+                      "graph": {"jobNodes": [{"id": "00000000-0000-0000-0000-000000000000",
+                                              "job": {"id": "6f56e714-37e4-4596-ae20-7016a1d954e9", "name": "Spark 2.4 java"}, 
+                                              "position": None,
+                                              "nextNodes": ["00000000-0000-0000-0000-000000000001"]},
+                                             {"id": "00000000-0000-0000-0000-000000000001",
+                                              "job": {"id": "6ea1b022-db8b-4af7-885b-56ddc9ba764a", "name": "bash"},
+                                              "position": None,
+                                              "nextNodes": []}],
+                               "conditionNodes": []},
+                      "creationDate": "2022-01-31T10:36:42.327Z",
+                      "creator": "john.doe",
+                      "isCurrent": True,
+                      "isMajor": False
+                    }],
         "creationDate": "2022-01-31T10:36:42.327Z",
         "creator": "john.doe",
         "isScheduled": False,
@@ -62,6 +79,22 @@ Response payload example :
             "endTime": "2022-02-04T00:00:27.249Z"
           }
         ],
+        "versions": [{"number": 1,
+                      "releaseNote": None,
+                      "graph": {"jobNodes": [{"id": "00000000-0000-0000-0000-000000000002",
+                                              "job": {"id": "6f56e714-37e4-4596-ae20-7016a1d459e9", "name": "Job test 1"}, 
+                                              "position": None,
+                                              "nextNodes": ["00000000-0000-0000-0000-000000000001"]},
+                                             {"id": "00000000-0000-0000-0000-000000000003",
+                                              "job": {"id": "6ea1b022-db8b-4af7-885b-56ddc9ba647a", "name": "Job test 2"},
+                                              "position": None,
+                                              "nextNodes": []}],
+                               "conditionNodes": []},
+                      "creationDate": "2022-02-03T14:41:39.422Z",
+                      "creator": "john.doe",
+                      "isCurrent": True,
+                      "isMajor": False
+                    }],
         "creationDate": "2022-02-03T14:41:39.422Z",
         "creator": "john.doe",
         "isScheduled": False,
@@ -112,6 +145,22 @@ Response payload example :
     "alerting": null,
     "pipelineInstanceCount": 0,
     "instances": [],
+     "versions": [{"number": 1,
+                      "releaseNote": None,
+                      "graph": {"jobNodes": [{"id": "00000000-0000-0000-0000-000000000000",
+                                              "job": {"id": "6f56e714-37e4-4596-ae20-7016a1d954e9", "name": "Spark 2.4 java"}, 
+                                              "position": None,
+                                              "nextNodes": ["00000000-0000-0000-0000-000000000001"]},
+                                             {"id": "00000000-0000-0000-0000-000000000001",
+                                              "job": {"id": "6ea1b022-db8b-4af7-885b-56ddc9ba764a", "name": "bash"},
+                                              "position": None,
+                                              "nextNodes": []}],
+                               "conditionNodes": []},
+                      "creationDate": "2022-01-31T10:36:42.327Z",
+                      "creator": "john.doe",
+                      "isCurrent": True,
+                      "isMajor": False
+                    }],
     "creationDate": "2022-01-31T10:36:42.327Z",
     "creator": "john.doe",
     "isScheduled": False,
@@ -184,7 +233,7 @@ Response payload example :
 }
 ```
 
-## Edit a pipeline
+## Editing a pipeline
 
 **saagieapi.pipelines.edit**
 
@@ -209,23 +258,20 @@ Response payload example :
 }
 ```
 
-## Upgrade a pipeline
+## Upgrading a pipeline
 
 **saagieapi.pipelines.upgrade**
 
 Example : 
 
 ```python
-# Get new job_id 
-job3_id = "7a706539-69dd-4f5d-bba3-4eac6be74d35"
-
 #Add new Job to pipeline
-id_job3 = "e5e9fa38-1af8-42e7-95df-8d983eb78387"
+job3_id = "e5e9fa38-1af8-42e7-95df-8d983eb78387"
 
 #Recreate a new GraphPipeline instance 
-job_node1 = JobNode(id_job1)
-job_node2 = JobNode(id_job2)
-job_node3 = JobNode(id_job3)
+job_node1 = JobNode(job1_id)
+job_node2 = JobNode(job2_id)
+job_node3 = JobNode(job3_id)
 condition_node_1 = ConditionNode()
 job_node1.add_next_node(condition_node_1)
 condition_node_1.add_success_node(job_node2)
@@ -259,7 +305,7 @@ Response payload example :
             {
                "id":"560d99bb-4e7b-4ab4-a5df-d879d31b4c0a",
                "job":{
-                  "id":"7a706539-69dd-4f5d-bba3-4eac6be74d35"
+                  "id":"e5e9fa38-1af8-42e7-95df-8d983eb78387"
                }
             }
          ],
@@ -277,7 +323,7 @@ Response payload example :
 }
 ```
 
-## Run a pipeline
+## Running a pipeline
 
 **saagieapi.pipelines.run**
 
@@ -297,7 +343,7 @@ Response payload example :
 }
 ```
 
-## Run with callback a pipeline
+## Running with callback a pipeline
 
 **saagieapi.pipelines.run_with_callback**
 
@@ -313,7 +359,7 @@ Response payload example :
 "SUCCEEDED"
 ```
 
-## Stop a pipeline
+## Stopping a pipeline
 
 **saagieapi.pipelines.stop**
 
@@ -337,7 +383,7 @@ Response payload example :
 }
 ```
 
-## Delete a pipeline
+## Deleting a pipeline
 
 **saagieapi.pipelines.delete**
 
@@ -352,3 +398,18 @@ Response payload example :
 }
 ```
 
+## Exporting a pipeline
+
+**saagie.pipelines.export**
+
+Example : 
+```python
+saagie.pipelines.export(pipeline_id="ca79c5c8-2e57-4a35-bcfc-5065f0ee901c", 
+                        output_folder="./output/pipeline/",
+                        error_folder="./output/error/pipeline/",
+                        versions_only_current=True)
+```
+Response payload example : 
+```python
+True
+```
