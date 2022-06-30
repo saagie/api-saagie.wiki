@@ -9,6 +9,7 @@
 8. [Updating project environment variables](#Updating-project-environment-variables)
 9. [Creating or updating project environment variables](#Creating-or-updating-project-environment-variables)
 10. [Deleting project environment variables](#Deleting-project-environment-variables)
+11. [Exporting project environment variables](#Exporting-project-environment-variables)
 
 
 ## Listing global environment variables
@@ -268,4 +269,22 @@ saagieapi.env_vars.delete_for_project(
 Response payload example :
 ```python
 {"deleteEnvironmentVariable": True}
+```
+
+## Exporting project environment variables
+
+**saagie.env_vars.export**
+
+Example :
+
+```python
+saagieapi.env_vars.export(project_id="50033e21-83c2-4431-a723-d54c2693b964", 
+                   output_folder="./output/env_vars/",
+                   error_folder="./output/error/",
+                   project_only=True)
+```
+
+Response payload example :
+```python
+True
 ```
