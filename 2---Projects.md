@@ -8,6 +8,7 @@
 7. [Creating a project](#Creating-a-project)
 8. [Editing a project](#editing-a-project)
 9. [Deleting a project](#Deleting-a-project)
+10. [Exporting a project](#Exporting-a-project)
 
 ## Listing projects
 
@@ -257,4 +258,23 @@ Response payload example :
 {
    "deleteProject":True
 }
+```
+
+## Exporting a project
+**saagieapi.projects.export**
+
+Example : 
+
+```python
+saagieapi.projects.export(project_id="8321e13c-892a-4481-8552-5be4d6cc5df4",
+                          output_folder="./output/",
+                          error_folder= "./error/",
+                          versions_only_current = True,
+                          project_only_env_vars = True)
+
+```
+
+Response payload example : 
+```python
+True
 ```
