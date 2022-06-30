@@ -11,6 +11,7 @@
 9. [Running a job](#Running-a-job)
 10. [Running a job with callback](#Running-a-job-with-callback)
 11. [Stopping a job](#Stopping-a-job)
+12. [Exporting a job](#Exporting-a-job)
 
 ## Listing jobs for a project
 
@@ -37,9 +38,16 @@ Response payload example :
          ],
          "versions": [
             {
+               "number": 1,
+               "creationDate": "2022-04-26T12:08:15.286Z",
                "releaseNote": "",
                "runtimeVersion": "3.7",
                "commandLine": "python {file} arg1 arg2",
+               "packageInfo": {"name": "_tmp_test.py",
+                               "downloadUrl": "/projects/api/platform/6/project/860b8dc8-e634-4c98-b2e7-f9ec32ab4771/job/fc7b6f52-5c3e-45bb-9a5f-a34bcea0fc10/version/1/artifact/_tmp_test.py"},
+               "dockerInfo": None,
+               "extraTechnology": None,
+               "isCurrent": True,
                "isMajor": False
             }
          ],
@@ -62,6 +70,7 @@ Response payload example :
          "graphPipelines": [
 
          ],
+         "doesUseGPU": False,
          "resources": None
       },
       {
@@ -86,9 +95,16 @@ Response payload example :
          ],
          "versions": [
             {
+               "number": 1,
+               "creationDate": "2022-04-19T13:13:09.091Z",
                "releaseNote": "",
                "runtimeVersion": "3.7",
                "commandLine": "python {file} arg1 arg2",
+               "packageInfo": {"name": "test.py",
+                               "downloadUrl": "/projects/api/platform/6/project/860b8dc8-e634-4c98-b2e7-f9ec32ab4771/job/e92ed170-50d6-4041-bba9-098a8e16f444/version/1/artifact/test.py"},
+               "dockerInfo": None,
+               "extraTechnology": None,
+               "isCurrent": True,
                "isMajor": False
             }
          ],
@@ -111,6 +127,7 @@ Response payload example :
          "graphPipelines": [
 
          ],
+         "doesUseGPU": False,
          "resources": None
       }
    ]
@@ -156,20 +173,45 @@ Response payload example :
                "id": "61f6175a-fd38-4fac-9fa9-a7b63554f14e",
                "status": "SUCCEEDED",
                "startTime": "2022-04-19T13:46:40.045Z",
-               "endTime": "2022-04-19T13:46:47.708Z"
+               "endTime": "2022-04-19T13:46:47.708Z",
+               "version": 
+                  {
+                     "number": 1,
+                     "releaseNote": "",
+                     "runtimeVersion": "3.7",
+                     "commandLine": "python {file} arg1 arg2",
+                     "isMajor": False,
+                     "doesUseGPU": False
+                  }
             },
             {
                "id": "befe73b2-81ab-418f-bc2f-9d012102a895",
                "status": "SUCCEEDED",
                "startTime": "2022-04-19T13:45:49.783Z",
-               "endTime": "2022-04-19T13:45:57.388Z"
+               "endTime": "2022-04-19T13:45:57.388Z",
+               "version": 
+                  {
+                     "number": 1,
+                     "releaseNote": "",
+                     "runtimeVersion": "3.7",
+                     "commandLine": "python {file} arg1 arg2",
+                     "isMajor": False,
+                     "doesUseGPU": False
+                  }
             }
          ],
       "versions": [
          {
+            "number": 1,
+            "creationDate": "2022-04-26T08:16:20.681Z",
             "releaseNote": "",
             "runtimeVersion": "3.7",
             "commandLine": "python {file} arg1 arg2",
+            "packageInfo": {"name": "test.py",
+                            "downloadUrl": "/projects/api/platform/6/project/860b8dc8-e634-4c98-b2e7-f9ec32ab4771/job/f5fce22d-2152-4a01-8c6a-4c2eb4808b6d/version/1/artifact/test.py"},
+            "dockerInfo": None,
+            "extraTechnology": None,
+            "isCurrent": True,
             "isMajor": False
          }
       ],
@@ -189,6 +231,7 @@ Response payload example :
       "graphPipelines": [
 
       ],
+      "doesUseGPU": False,
       "resources": None
    }
 }
@@ -208,13 +251,18 @@ Response payload example :
 {
    "jobInstance":{
       "id":"befe73b2-81ab-418f-bc2f-9d012102a895",
+      "number": 1,
       "status":"SUCCEEDED",
+      "startTime": "2022-04-19T13:45:49.783Z",
+      "endTime": "2022-04-19T13:45:57.388Z",
+      "jobId": "f5fce22d-2152-4a01-8c6a-4c2eb4808b6d",
       "version":{
+         "number": 1,
          "releaseNote":"",
          "runtimeVersion":"3.7",
          "commandLine":"python {file} arg1 arg2",
          "isMajor":False,
-         "doesUseGPU":False
+         "isCurrent":True
       }
    }
 }
@@ -439,4 +487,20 @@ Response payload example :
       "jobId":"e92ed472-50d6-4041-bba9-098a8e16f444"
    }
 }
+```
+## Exporting a job
+**saagieapi.jobs.export**
+
+Example :
+
+```python
+saagie.jobs.export(job_id="f5fce22d-2152-4a01-8c6a-4c2eb4808b6d", 
+                   output_folder="./output/job/",
+                   error_folder="./output/error/",
+                   versions_only_current=True)
+
+```
+Response payload example :
+```python
+True
 ```
