@@ -10,6 +10,8 @@
 9. [Creating or updating project environment variables](#Creating-or-updating-project-environment-variables)
 10. [Deleting project environment variables](#Deleting-project-environment-variables)
 11. [Exporting project environment variables](#Exporting-project-environment-variables)
+12. [Importing global environment variables](#Importing-global-environment-variables)
+13. [Importing project environment variables](#Importing-project-environment-variables)
 
 
 ## Listing global environment variables
@@ -282,6 +284,37 @@ saagieapi.env_vars.export(project_id="50033e21-83c2-4431-a723-d54c2693b964",
                           output_folder="./output/env_vars/",
                           error_folder="./output/error/",
                           project_only=True)
+```
+
+Response payload example :
+```python
+True
+```
+
+## Importing global environment variables
+
+**saagieapi.env_vars.import_from_json**
+
+Example :
+
+```python
+saagieapi.env_vars.import_from_json(json_file="/path/to/the/json/file.json")
+```
+
+Response payload example :
+```python
+True
+```
+
+## Importing project environment variables
+
+**saagieapi.env_vars.import_from_json**
+
+Example :
+
+```python
+saagieapi.env_vars.import_from_json(json_file="/path/to/the/json/file.json", 
+                                    project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771")
 ```
 
 Response payload example :
