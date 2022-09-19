@@ -5,7 +5,9 @@
 5. [Editing an app](#Edit-an-app)
 6. [Deleting an app](#Deleting-an-app)
 7. [Running an app](#Running-an-app)
-7. [Stopping an app](#Stopping-an-app)
+8. [Stopping an app](#Stopping-an-app)
+9. [Exporting an app](#Exporting-an-app)
+10. [Importing an app](#Importing-an-app)
 
 ## Listing apps in project
 
@@ -296,4 +298,36 @@ Response payload example :
   	}
 }
 
+```
+
+## Exporting an app
+
+**saagieapi.apps.export**
+
+Example : 
+
+```python
+saagieapi.apps.export(app_id="befeacff-8b3b-4269-bf6d-73b5f369313a", 
+                      output_folder="./output/app/",
+                      error_folder="./output/error/",
+                      versions_only_current=True)
+```
+Response payload example :
+```
+True
+```
+
+## Importing an app
+
+**saagieapi.apps.import_from_json**
+
+Example : 
+
+```python
+saagieapi.apps.import_from_json(json_file="/path/to/the/json/file.json", 
+                      project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771")
+```
+Response payload example :
+```
+True
 ```
