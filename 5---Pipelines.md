@@ -11,6 +11,7 @@
 10. [Stopping a pipeline](#Stopping-a-pipeline)
 11. [Deleting a pipeline](#Deleting-a-pipeline)
 12. [Exporting a pipeline](#Exporting-a-pipeline)
+13. [Importing a pipeline](#Importing-a-pipeline)
 
 
 ## Listing pipelines for a project
@@ -408,6 +409,20 @@ saagieapi.pipelines.export(pipeline_id="ca79c5c8-2e57-4a35-bcfc-5065f0ee901c",
                            output_folder="./output/pipeline/",
                            error_folder="./output/error/pipeline/",
                            versions_only_current=True)
+```
+Response payload example : 
+```python
+True
+```
+
+## Importing a pipeline
+
+**saagieapi.pipelines.import_from_json**
+
+Example : 
+```python
+saagieapi.pipelines.import_from_json(json_file="/path/to/the/json/file.json", 
+                                     project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771")
 ```
 Response payload example : 
 ```python
