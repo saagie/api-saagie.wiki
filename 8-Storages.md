@@ -129,3 +129,30 @@ Response payload example :
     }
 }
 ```
+
+## Creating a storage
+
+**saagieapi.storages.create**
+
+Example :
+
+```python
+saagieapi.storages.create(project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771",
+                          storage_name="storage name",
+                          storage_size="64 MB",
+                          storage_description="storage description")
+```
+Response payload example :
+```python
+{
+    "createVolume":{
+        "id":"fdb43a11-ccec-4b10-9690-2b83fbd7eb93",
+        "name":"storage_name",
+        "size":"128 MB",
+        "description":"Be happy",
+        "creationDate":"2022-09-12T13:52:19.523Z",
+        "creator":"guillaume.prevost",
+        "linkedApp":"None"
+    }
+}
+```
