@@ -12,6 +12,7 @@
 10. [Running a job with callback](#Running-a-job-with-callback)
 11. [Stopping a job](#Stopping-a-job)
 12. [Exporting a job](#Exporting-a-job)
+12. [Importing a job](#Importing-a-job)
 
 ## Listing jobs for a project
 
@@ -498,6 +499,22 @@ saagieapi.jobs.export(job_id="f5fce22d-2152-4a01-8c6a-4c2eb4808b6d",
                       output_folder="./output/job/",
                       error_folder="./output/error/",
                       versions_only_current=True)
+
+```
+Response payload example :
+```python
+True
+```
+
+## Importing a job
+**saagieapi.jobs.import_from_json**
+
+Example :
+
+```python
+saagieapi.jobs.import_from_json(json_file="/path/to/the/json/file.json", 
+                      project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771",
+                      path_to_package="/path/to/the/package/of/the/job")
 
 ```
 Response payload example :
