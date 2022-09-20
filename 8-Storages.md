@@ -1,6 +1,7 @@
 
 1. [Listing storages for a project](#Listing-storages-for-a-project)
 2. [Getting storages information](#Getting-storage-information)
+3. [Creating a storage](#Creating-a-storage)
 
 ## Listing storages for a project
 
