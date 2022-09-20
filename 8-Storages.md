@@ -2,6 +2,9 @@
 1. [Listing storages for a project](#Listing-storages-for-a-project)
 2. [Getting storages information](#Getting-storage-information)
 3. [Creating a storage](#Creating-a-storage)
+4. [Editing a storage](#Editing-a-storage)
+5. [Deleting a storage](#Deleting-a-storage)
+6. [Unlinking a storage](#Unlinking-a-storage)
 
 ## Listing storages for a project
 
@@ -140,7 +143,7 @@ Example :
 ```python
 saagieapi.storages.create(project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771",
                           storage_name="storage name",
-                          storage_size="64 MB",
+                          storage_size="128 MB",
                           storage_description="storage description")
 ```
 Response payload example :
@@ -148,12 +151,73 @@ Response payload example :
 {
     "createVolume":{
         "id":"fdb43a11-ccec-4b10-9690-2b83fbd7eb93",
-        "name":"storage_name",
+        "name":"storage name",
         "size":"128 MB",
-        "description":"Be happy",
+        "description":"storage description",
         "creationDate":"2022-09-12T13:52:19.523Z",
-        "creator":"guillaume.prevost",
+        "creator":"user.name",
         "linkedApp":"None"
+    }
+}
+```
+
+## Editing a storage
+
+**saagieapi.storages.edit**
+
+Example :
+
+```python
+saagieapi.storages.edit(storage_id="fdb43a11-ccec-4b10-9690-2b83fbd7eb93",
+                        storage_name="storage new name",
+                        storage_description="storage new description")
+```
+Response payload example :
+```python
+{
+    "editVolume":{
+        "id":"fdb43a11-ccec-4b10-9690-2b83fbd7eb93",
+        "name":"storage new name",
+    }
+}
+```
+
+## Deleting a storage
+
+**saagieapi.storages.delete**
+
+Example :
+
+```python
+saagieapi.storages.delete(storage_id="fdb43a11-ccec-4b10-9690-2b83fbd7eb93",
+                          project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771")
+```
+Response payload example :
+```python
+{
+    "deleteVolume":{
+        "id":"fdb43a11-ccec-4b10-9690-2b83fbd7eb93",
+        "name":"storage new name",
+    }
+}
+```
+
+## Unlinking a storage
+
+**saagieapi.storages.unlink**
+
+Example :
+
+```python
+saagieapi.storages.unlink(storage_id="fdb43a11-ccec-4b10-9690-2b83fbd7eb93",
+                          project_id="860b8dc8-e634-4c98-b2e7-f9ec32ab4771")
+```
+Response payload example :
+```python
+{
+    "unlinkVolume":{
+        "id":"fdb43a11-ccec-4b10-9690-2b83fbd7eb93",
+        "name":"storage new name",
     }
 }
 ```
