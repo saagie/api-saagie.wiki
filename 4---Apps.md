@@ -8,6 +8,7 @@
 8. [Stopping an app](#Stopping-an-app)
 9. [Exporting an app](#Exporting-an-app)
 10. [Importing an app](#Importing-an-app)
+11. [Getting app id from name](#Getting-app-id-from-name)
 
 ## Listing apps in project
 
@@ -570,4 +571,18 @@ saagieapi.apps.import_from_json(json_file="/path/to/the/json/file.json",
 Response payload example :
 ```
 True
+```
+
+## Getting app id from name
+
+**saagieapi.apps.get_id**
+
+Example : 
+
+```python
+saagieapi.apps.get_id(project_name="Test project", app_name="Grafana")
+```
+Response payload example :
+```
+f5fce22d-2152-4a01-8c6a-4c2eb4808b6d
 ```
